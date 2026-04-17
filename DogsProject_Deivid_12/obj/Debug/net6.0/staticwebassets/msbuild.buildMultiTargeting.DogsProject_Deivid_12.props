@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\DogsProject_Deivid_12.props" />
+</Project>

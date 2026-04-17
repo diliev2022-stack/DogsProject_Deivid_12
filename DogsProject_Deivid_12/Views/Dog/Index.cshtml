@@ -1,0 +1,24 @@
+@model IEnumerable<DogsProject_Deivid_12.Models.Dog>
+
+<h1>All Dogs</h1>
+
+<a href="/Dog/Create">Add Dog</a>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Breed</th>
+    <th>Picture</th>
+</tr>
+
+@foreach (var dog in Model)
+{
+<tr>
+    <td>@dog.Name</td>
+    <td>@dog.Age</td>
+    <td>@dog.Breed</td>
+    <td><img src="@dog.Picture" width="100"/></td>
+</tr>
+}
+</table>
